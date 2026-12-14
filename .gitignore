@@ -1,0 +1,19 @@
+# Dependencias y paquetes
+node_modules/
+vendor/
+
+# Archivos de configuración y API keys (muy importante para no exponer claves)
+.env
+.env.*
+config.php
+config.local.php
+
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs y temporales
+*.log
+npm-debug.log*
